@@ -250,6 +250,7 @@ h2::after {
 .authors { font-size: 13px; color: var(--muted); margin: 4px 0; }
 .authors b { color: var(--ink); }
 .pub-summary { font-size: 14px; margin: 6px 0 10px; }
+.pub-summary:last-child { margin-bottom: 0; }
 .pub-links { display: flex; gap: 10px; }
 
 /* ---------- Work / Projects ---------- */

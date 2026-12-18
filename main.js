@@ -56,11 +56,11 @@ function render() {
       <li class="pub">
         <div class="pub-head">
           <p class="pub-title">${p.title}</p>
-          <span class="tag${p.venue === "Preprint" ? " preprint" : ""}">${p.venue} ${p.year}</span>
+          <span class="tag${p.venue === "Preprint" || p.venue === "Under Review" ? " preprint" : ""}">${p.venue} ${p.year}</span>
         </div>
         <p class="authors">${me(p.authors)}</p>
         <p class="pub-summary">${p.summary}</p>
-        <div class="pub-links">${p.links.map((l) => `<a class="btn small" href="${l.href}" target="_blank" rel="noopener">${l.label}</a>`).join("")}</div>
+        ${p.links && p.links.length ? `<div class="pub-links">${p.links.map((l) => `<a class="btn small" href="${l.href}" target="_blank" rel="noopener">${l.label}</a>`).join("")}</div>` : ""}
       </li>`)
     .join("");
 

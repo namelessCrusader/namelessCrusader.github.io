@@ -2,9 +2,10 @@
 
 const SITE = {
   name: "Nisarg Parikh",
-  email: "nisargparikh.cse@gmail.com",
+  email: "nkparikh@umass.edu",
   links: [
-    { label: "Email", href: "mailto:nisargparikh.cse@gmail.com" },
+    { label: "Email", href: "mailto:nkparikh@umass.edu" },
+    { label: "Scholar", href: "https://scholar.google.com/citations?user=fQJsU6wAAAAJ" },
     { label: "GitHub", href: "https://github.com/namelessCrusader" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/nisargparikh-/" },
     { label: "CV", href: "assets/Nisarg_Parikh_CV.pdf" },
@@ -24,21 +25,31 @@ const SITE = {
      advised by Andrew Lan.
      Before that I did my MS at Northeastern.`,
     `I work on language models: making them <em>know when they don't know</em> (calibration),
-     aligning them with preference optimization, and fine-tuning them cheaply. Along the way
-     I've also dabbled in federated learning and procedurally generating
-     Mario levels.`,
+     post-training and multi-turn RL without clean verifiers, and where transformer attention
+     breaks on exact long-context lookup. Along the way I've also worked on task-vector capability
+     probes, federated learning, and procedurally generating Mario levels.`,
+    `Currently looking for <b>Summer 2027 research internships</b> (<a href="mailto:nkparikh@umass.edu">nkparikh@umass.edu</a>).`,
   ],
 
   news: [
-    { date: "2026", text: "Reviewing for NeurIPS '26 (Gold Reviewer), ICML '26 and AAAI '27." },
+    { date: "Dec 2026", text: "GradeDescent preprint is out on arXiv." },
+    { date: "2026", text: "Reviewing for NeurIPS '26 (Top Reviewer), ICML '26 (Gold Reviewer), ICLR '27, AISTATS '27 and AAAI '27." },
     { date: "Jan 2026", text: "CATTO preprint is out on arXiv." },
-    { date: "Summer 2025", text: "Research intern at Adobe in Bangalore, working on confidence calibration for LLMs." },
+    { date: "Summer 2025", text: "Research intern at Adobe Research in Bangalore, working on confidence calibration for LLMs." },
     { date: "2025", text: "LookAlike accepted at BEA 2025." },
     { date: "Sep 2024", text: "Started my PhD at UMass Amherst." },
     { date: "2024", text: "Spry (Thinking Forward) accepted at NeurIPS 2024." },
   ],
 
   publications: [
+    {
+      title: "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      authors: "Nisarg Parikh, Andrew Lan",
+      venue: "Preprint",
+      year: "2026",
+      summary: "GradeDescent: progressively removing grade-level math ability via task-vector negation across knowledge tracing, scoring, and student simulation.",
+      links: [{ label: "arXiv", href: "https://arxiv.org/abs/2612.25177" }],
+    },
     {
       title: "CATTO: Balancing Preferences and Confidence in Language Models",
       authors: "Nisarg Parikh, Kunjal Panchal, Ananya Sai, Pannaga Shivaswamy, Andrew Lan",
@@ -49,7 +60,7 @@ const SITE = {
     },
     {
       title: "LookAlike: Consistent Distractor Generation in Math MCQs",
-      authors: "Nisarg Parikh, Alexander Scarlatos, Nigel Fernandez, Andrew Lan",
+      authors: "Nisarg Parikh, Alexander Scarlatos, Nigel Fernandez, Simon Woodhead, Andrew Lan",
       venue: "BEA @ ACL",
       year: "2025",
       summary: "Using preference optimization to generate wrong answer options that are consistent with real student errors.",
@@ -57,7 +68,7 @@ const SITE = {
     },
     {
       title: "Thinking Forward: Memory-Efficient Federated Finetuning of Language Models",
-      authors: "Kunjal Panchal, Nisarg Parikh, Sunav Choudhary, Yuriy Brun, Hui Guan",
+      authors: "Kunjal Panchal, Nisarg Parikh, Sunav Choudhary, Lijun Zhang, Yuriy Brun, Hui Guan",
       venue: "NeurIPS",
       year: "2024",
       summary: "Spry: federated fine-tuning of LLMs with forward-mode automatic differentiation.",
@@ -75,7 +86,7 @@ const SITE = {
 
   experience: [
     {
-      org: "Adobe",
+      org: "Adobe Research",
       role: "Research Intern",
       where: "Bangalore, India",
       when: "May – Aug 2025",
